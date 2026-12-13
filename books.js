@@ -49,7 +49,8 @@ document.addEventListener("DOMContentLoaded", () => {
   function renderYearStats(books) {
     const thisYear = books.filter((b) => {
       if (!b.readAt) return false;
-      return new Date(b.readAt).getFullYear() === CURRENT_YEAR;
+      // Read dates are stored as midnight UTC, so take the year in UTC too.
+      return new Date(b.readAt).getUTCFullYear() === CURRENT_YEAR;
     });
     if (!thisYear.length) return;
 

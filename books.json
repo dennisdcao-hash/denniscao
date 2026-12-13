@@ -6,8 +6,9 @@
       "cover": "covers/7942857546.jpg",
       "pages": 362,
       "rating": 0,
-      "link": "https://www.goodreads.com/review/show/7942857546?utm_medium=api&utm_source=rss",
-      "readAt": null
+      "link": "https://www.goodreads.com/book/show/55710304",
+      "readAt": null,
+      "id": "7942857546"
     },
     {
       "title": "Kissinger: A Biography",
@@ -15,19 +16,120 @@
       "cover": "covers/6140416625.jpg",
       "pages": 896,
       "rating": 0,
-      "link": "https://www.goodreads.com/review/show/6140416625?utm_medium=api&utm_source=rss",
-      "readAt": null
+      "link": "https://www.goodreads.com/book/show/10887",
+      "readAt": null,
+      "id": "6140416625"
     }
   ],
   "read": [
+    {
+      "title": "Saturation Point (Terrible Worlds: Transformations)",
+      "author": "Adrian Tchaikovsky",
+      "cover": "covers/9176496792.jpg",
+      "pages": 165,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/199798188",
+      "readAt": "Sun, 13 Dec 2026 00:00:00 +0000",
+      "id": "9176496792",
+      "readAtApprox": true
+    },
+    {
+      "title": "Pretenders to the Throne of God (The Tyrant Philosophers, #4)",
+      "author": "Adrian Tchaikovsky",
+      "cover": "covers/9167336849.jpg",
+      "pages": 493,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/231387493",
+      "readAt": "Sun, 13 Dec 2026 00:00:00 +0000",
+      "id": "9167336849",
+      "readAtApprox": true
+    },
+    {
+      "title": "The Redemption of Time (Remembrance of Earth’s Past)",
+      "author": "Baoshu",
+      "cover": "covers/9138031616.jpg",
+      "pages": 400,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/36262251",
+      "readAt": "Sun, 13 Dec 2026 00:00:00 +0000",
+      "id": "9138031616",
+      "readAtApprox": true
+    },
+    {
+      "title": "Days of Shattered Faith (The Tyrant Philosophers, #3)",
+      "author": "Adrian Tchaikovsky",
+      "cover": "covers/9139578639.jpg",
+      "pages": 525,
+      "rating": 3,
+      "link": "https://www.goodreads.com/book/show/210384894",
+      "readAt": "Sun, 13 Dec 2026 00:00:00 +0000",
+      "id": "9139578639",
+      "readAtApprox": true
+    },
+    {
+      "title": "How to Hide an Empire: A History of the Greater United States",
+      "author": "Daniel Immerwahr",
+      "cover": "covers/9135673385.jpg",
+      "pages": 513,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/40121985",
+      "readAt": "Sun, 13 Dec 2026 00:00:00 +0000",
+      "id": "9135673385",
+      "readAtApprox": true
+    },
+    {
+      "title": "The Alloy of Law (Mistborn, #4)",
+      "author": "Brandon Sanderson",
+      "cover": "covers/9118092119.jpg",
+      "pages": 325,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/10803121",
+      "readAt": "Sun, 13 Dec 2026 00:00:00 +0000",
+      "id": "9118092119",
+      "readAtApprox": true
+    },
+    {
+      "title": "The Hero of Ages (Mistborn, #3)",
+      "author": "Brandon Sanderson",
+      "cover": "covers/9113371209.jpg",
+      "pages": 572,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/2767793",
+      "readAt": "Sun, 13 Dec 2026 00:00:00 +0000",
+      "id": "9113371209",
+      "readAtApprox": true
+    },
+    {
+      "title": "Engines of Reason (Elder Race #2)",
+      "author": "Adrian Tchaikovsky",
+      "cover": "covers/9073683745.jpg",
+      "pages": 175,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/244947450",
+      "readAt": "Sun, 13 Dec 2026 00:00:00 +0000",
+      "id": "9073683745",
+      "readAtApprox": true
+    },
+    {
+      "title": "Lords of the Sith (Star Wars)",
+      "author": "Paul S. Kemp",
+      "cover": "covers/9070229940.jpg",
+      "pages": 285,
+      "rating": 3,
+      "link": "https://www.goodreads.com/book/show/22012290",
+      "readAt": "Sun, 13 Dec 2026 00:00:00 +0000",
+      "id": "9070229940",
+      "readAtApprox": true
+    },
     {
       "title": "Green City Wars",
       "author": "Adrian Tchaikovsky",
       "cover": "covers/9052681323.jpg",
       "pages": 368,
       "rating": 3,
-      "link": "https://www.goodreads.com/review/show/9052681323?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 25 Oct 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/240019842",
+      "readAt": "Sun, 25 Oct 2026 00:00:00 +0000",
+      "id": "9052681323"
     },
     {
       "title": "Inhibitor Phase (Revelation Space #4)",
@@ -35,8 +137,9 @@
       "cover": "covers/9021662507.jpg",
       "pages": 432,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/9021662507?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 12 Oct 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/56072402",
+      "readAt": "Mon, 12 Oct 2026 00:00:00 +0000",
+      "id": "9021662507"
     },
     {
       "title": "Tarkin (Star Wars)",
@@ -44,8 +147,9 @@
       "cover": "covers/9017592188.jpg",
       "pages": 288,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/9017592188?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 11 Oct 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/22012250",
+      "readAt": "Sun, 11 Oct 2026 00:00:00 +0000",
+      "id": "9017592188"
     },
     {
       "title": "Bloodline (Star Wars)",
@@ -53,8 +157,9 @@
       "cover": "covers/8974185399.jpg",
       "pages": 13,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8974185399?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 23 Sep 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/27209239",
+      "readAt": "Wed, 23 Sep 2026 00:00:00 +0000",
+      "id": "8974185399"
     },
     {
       "title": "Master and Apprentice (Star Wars)",
@@ -62,8 +167,9 @@
       "cover": "covers/8947690593.jpg",
       "pages": 330,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8947690593?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 14 Sep 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/40917496",
+      "readAt": "Mon, 14 Sep 2026 00:00:00 +0000",
+      "id": "8947690593"
     },
     {
       "title": "Shadow Fall",
@@ -71,8 +177,9 @@
       "cover": "covers/8937013169.jpg",
       "pages": 416,
       "rating": 3,
-      "link": "https://www.goodreads.com/review/show/8937013169?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 10 Sep 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/52590032",
+      "readAt": "Thu, 10 Sep 2026 00:00:00 +0000",
+      "id": "8937013169"
     },
     {
       "title": "Alphabet Squadron",
@@ -80,8 +187,9 @@
       "cover": "covers/8921763536.jpg",
       "pages": 560,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8921763536?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 5 Sep 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/42207529",
+      "readAt": "Sat, 5 Sep 2026 00:00:00 +0000",
+      "id": "8921763536"
     },
     {
       "title": "House of Open Wounds (The Tyrant Philosophers, #2)",
@@ -89,8 +197,9 @@
       "cover": "covers/8900450423.jpg",
       "pages": 608,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8900450423?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 29 Aug 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/150254281",
+      "readAt": "Sat, 29 Aug 2026 00:00:00 +0000",
+      "id": "8900450423"
     },
     {
       "title": "Service Model",
@@ -98,8 +207,9 @@
       "cover": "covers/8884351311.jpg",
       "pages": 384,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8884351311?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 23 Aug 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/195790861",
+      "readAt": "Sun, 23 Aug 2026 00:00:00 +0000",
+      "id": "8884351311"
     },
     {
       "title": "Children of Strife (Children of Time, #4)",
@@ -107,8 +217,9 @@
       "cover": "covers/8843461920.jpg",
       "pages": 679,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/8843461920?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 9 Aug 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/231953328",
+      "readAt": "Sun, 9 Aug 2026 00:00:00 +0000",
+      "id": "8843461920"
     },
     {
       "title": "Sanctuary (Star Wars: Bad Batch)",
@@ -116,8 +227,9 @@
       "cover": "covers/8841214518.jpg",
       "pages": 320,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8841214518?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 8 Aug 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/221805141",
+      "readAt": "Sat, 8 Aug 2026 00:00:00 +0000",
+      "id": "8841214518"
     },
     {
       "title": "Wedge's Gamble (Star Wars: X-Wing, #2)",
@@ -125,8 +237,9 @@
       "cover": "covers/8841212738.jpg",
       "pages": 357,
       "rating": 3,
-      "link": "https://www.goodreads.com/review/show/8841212738?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 1 Aug 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/513198",
+      "readAt": "Sat, 1 Aug 2026 00:00:00 +0000",
+      "id": "8841212738"
     },
     {
       "title": "Exhalation",
@@ -134,8 +247,9 @@
       "cover": "covers/8802943812.jpg",
       "pages": 368,
       "rating": 0,
-      "link": "https://www.goodreads.com/review/show/8802943812?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 26 Jul 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/41160292",
+      "readAt": "Sun, 26 Jul 2026 00:00:00 +0000",
+      "id": "8802943812"
     },
     {
       "title": "Wraith Squadron (Star Wars: X-Wing, #5)",
@@ -143,17 +257,9 @@
       "cover": "covers/8801966206.jpg",
       "pages": 416,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8801966206?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 25 Jul 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Star Wars: Rebel Rising",
-      "author": "Beth Revis",
-      "cover": "covers/8785017915.jpg",
-      "pages": 410,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8785017915?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 19 Jul 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/773545",
+      "readAt": "Sat, 25 Jul 2026 00:00:00 +0000",
+      "id": "8801966206"
     },
     {
       "title": "Star Wars: Catalyst - A Rogue One Novel",
@@ -161,8 +267,19 @@
       "cover": "covers/8783535529.jpg",
       "pages": 330,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/8783535529?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 19 Jul 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/29662066",
+      "readAt": "Sun, 19 Jul 2026 00:00:00 +0000",
+      "id": "8783535529"
+    },
+    {
+      "title": "Star Wars: Rebel Rising",
+      "author": "Beth Revis",
+      "cover": "covers/8785017915.jpg",
+      "pages": 410,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/32617148",
+      "readAt": "Sun, 19 Jul 2026 00:00:00 +0000",
+      "id": "8785017915"
     },
     {
       "title": "Killers of the Flower Moon: The Osage Murders and the Birth of the FBI",
@@ -170,8 +287,9 @@
       "cover": "covers/8780874859.jpg",
       "pages": 338,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/8780874859?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 18 Jul 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/193388249",
+      "readAt": "Sat, 18 Jul 2026 00:00:00 +0000",
+      "id": "8780874859"
     },
     {
       "title": "Absolution Gap (The Inhibitor Sequence, #3)",
@@ -179,8 +297,9 @@
       "cover": "covers/8771305272.jpg",
       "pages": 756,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8771305272?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 14 Jul 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/89184",
+      "readAt": "Tue, 14 Jul 2026 00:00:00 +0000",
+      "id": "8771305272"
     },
     {
       "title": "Fate of the Jedi: Apocalypse (Star Wars: Fate of the Jedi, #9)",
@@ -188,8 +307,9 @@
       "cover": "covers/8756694167.jpg",
       "pages": 496,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8756694167?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 9 Jul 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/6100859",
+      "readAt": "Thu, 9 Jul 2026 00:00:00 +0000",
+      "id": "8756694167"
     },
     {
       "title": "The Well of Ascension (Mistborn, #2)",
@@ -197,8 +317,9 @@
       "cover": "covers/8749375092.jpg",
       "pages": 592,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8749375092?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 5 Jul 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/68429",
+      "readAt": "Sun, 5 Jul 2026 00:00:00 +0000",
+      "id": "8749375092"
     },
     {
       "title": "Rogue Squadron (Star Wars: X-Wing, #1)",
@@ -206,8 +327,9 @@
       "cover": "covers/8682517822.jpg",
       "pages": 388,
       "rating": 3,
-      "link": "https://www.goodreads.com/review/show/8682517822?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 13 Jun 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/513176",
+      "readAt": "Sat, 13 Jun 2026 00:00:00 +0000",
+      "id": "8682517822"
     },
     {
       "title": "Ascension (Star Wars: Fate of the Jedi, #8)",
@@ -215,8 +337,9 @@
       "cover": "covers/8676896835.jpg",
       "pages": 410,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8676896835?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 10 Jun 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/11360032",
+      "readAt": "Wed, 10 Jun 2026 00:00:00 +0000",
+      "id": "8676896835"
     },
     {
       "title": "The LEGO Story: How a Little Toy Sparked the World’s Imagination",
@@ -224,8 +347,9 @@
       "cover": "covers/8670700982.jpg",
       "pages": 432,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/8670700982?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 8 Jun 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/60254223",
+      "readAt": "Mon, 8 Jun 2026 00:00:00 +0000",
+      "id": "8670700982"
     },
     {
       "title": "Harry Potter and the Sorcerer's Stone (Harry Potter, #1)",
@@ -233,8 +357,9 @@
       "cover": "covers/8669209758.jpg",
       "pages": 309,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/8669209758?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 7 Jun 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/3",
+      "readAt": "Sun, 7 Jun 2026 00:00:00 +0000",
+      "id": "8669209758"
     },
     {
       "title": "Fate of the Jedi: Conviction (Star Wars: Fate of the Jedi, #7)",
@@ -242,8 +367,9 @@
       "cover": "covers/8662704895.jpg",
       "pages": 380,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8662704895?utm_medium=api&utm_source=rss",
-      "readAt": "Fri, 5 Jun 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/7911068",
+      "readAt": "Fri, 5 Jun 2026 00:00:00 +0000",
+      "id": "8662704895"
     },
     {
       "title": "Fate of the Jedi: Vortex (Star Wars: Fate of the Jedi, #6)",
@@ -251,8 +377,9 @@
       "cover": "covers/8651315094.jpg",
       "pages": 363,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8651315094?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 1 Jun 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/7913023",
+      "readAt": "Mon, 1 Jun 2026 00:00:00 +0000",
+      "id": "8651315094"
     },
     {
       "title": "Fate of the Jedi: Allies (Star Wars: Fate of the Jedi, #5)",
@@ -260,8 +387,9 @@
       "cover": "covers/8644492417.jpg",
       "pages": 345,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/8644492417?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 30 May 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/6879289",
+      "readAt": "Sat, 30 May 2026 00:00:00 +0000",
+      "id": "8644492417"
     },
     {
       "title": "On the Edge: The Art of Risking Everything",
@@ -269,8 +397,9 @@
       "cover": "covers/8634335268.jpg",
       "pages": 576,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8634335268?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 26 May 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/204236707",
+      "readAt": "Tue, 26 May 2026 00:00:00 +0000",
+      "id": "8634335268"
     },
     {
       "title": "Fate of the Jedi: Abyss (Star Wars: Fate of the Jedi, #3)",
@@ -278,8 +407,9 @@
       "cover": "covers/8629929134.jpg",
       "pages": 374,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8629929134?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 25 May 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/6100873",
+      "readAt": "Mon, 25 May 2026 00:00:00 +0000",
+      "id": "8629929134"
     },
     {
       "title": "Mistborn: The Final Empire (Mistborn, #1)",
@@ -287,8 +417,9 @@
       "cover": "covers/8624606513.jpg",
       "pages": 541,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8624606513?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 23 May 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/68428",
+      "readAt": "Sat, 23 May 2026 00:00:00 +0000",
+      "id": "8624606513"
     },
     {
       "title": "Redemption Ark (The Inhibitor Sequence, #2)",
@@ -296,8 +427,9 @@
       "cover": "covers/8453542140.jpg",
       "pages": 694,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8453542140?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 17 May 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/89190",
+      "readAt": "Sun, 17 May 2026 00:00:00 +0000",
+      "id": "8453542140"
     },
     {
       "title": "Genghis Khan and the Making of the Modern World",
@@ -305,17 +437,9 @@
       "cover": "covers/8602998965.jpg",
       "pages": 352,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8602998965?utm_medium=api&utm_source=rss",
-      "readAt": "Fri, 15 May 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Breakneck: China's Quest to Engineer the Future",
-      "author": "Dan  Wang",
-      "cover": "covers/8296019008.jpg",
-      "pages": 275,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8296019008?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 4 Feb 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/40718726",
+      "readAt": "Fri, 15 May 2026 00:00:00 +0000",
+      "id": "8602998965"
     },
     {
       "title": "Cage of Souls",
@@ -323,8 +447,9 @@
       "cover": "covers/8588985778.jpg",
       "pages": 608,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8588985778?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 9 May 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/40803025",
+      "readAt": "Sat, 9 May 2026 00:00:00 +0000",
+      "id": "8588985778"
     },
     {
       "title": "The Brewer's Tale: A History of the World According to Beer",
@@ -332,8 +457,9 @@
       "cover": "covers/8587251313.jpg",
       "pages": 304,
       "rating": 3,
-      "link": "https://www.goodreads.com/review/show/8587251313?utm_medium=api&utm_source=rss",
-      "readAt": "Fri, 8 May 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/20663698",
+      "readAt": "Fri, 8 May 2026 00:00:00 +0000",
+      "id": "8587251313"
     },
     {
       "title": "Shadow of the Sith (Star Wars)",
@@ -341,8 +467,9 @@
       "cover": "covers/8574619559.jpg",
       "pages": 465,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8574619559?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 4 May 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/59149048",
+      "readAt": "Mon, 4 May 2026 00:00:00 +0000",
+      "id": "8574619559"
     },
     {
       "title": "Fate of the Jedi: Omen (Star Wars: Fate of the Jedi, #2)",
@@ -350,8 +477,9 @@
       "cover": "covers/8560159441.jpg",
       "pages": 276,
       "rating": 3,
-      "link": "https://www.goodreads.com/review/show/8560159441?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 28 Apr 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/5826352",
+      "readAt": "Tue, 28 Apr 2026 00:00:00 +0000",
+      "id": "8560159441"
     },
     {
       "title": "Fate of the Jedi: Outcast (Star Wars: Fate of the Jedi, #1)",
@@ -359,17 +487,9 @@
       "cover": "covers/8560158521.jpg",
       "pages": 318,
       "rating": 3,
-      "link": "https://www.goodreads.com/review/show/8560158521?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 26 Apr 2026 00:00:00 +0000"
-    },
-    {
-      "title": "City of Last Chances (The Tyrant Philosophers, #1)",
-      "author": "Adrian Tchaikovsky",
-      "cover": "covers/8551919490.jpg",
-      "pages": 500,
-      "rating": 3,
-      "link": "https://www.goodreads.com/review/show/8551919490?utm_medium=api&utm_source=rss",
-      "readAt": null
+      "link": "https://www.goodreads.com/book/show/4161697",
+      "readAt": "Sun, 26 Apr 2026 00:00:00 +0000",
+      "id": "8560158521"
     },
     {
       "title": "Star Wars: Scoundrels",
@@ -377,8 +497,9 @@
       "cover": "covers/8521585092.jpg",
       "pages": 393,
       "rating": 3,
-      "link": "https://www.goodreads.com/review/show/8521585092?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 14 Apr 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/13573427",
+      "readAt": "Tue, 14 Apr 2026 00:00:00 +0000",
+      "id": "8521585092"
     },
     {
       "title": "Dark Disciple (Star Wars)",
@@ -386,8 +507,9 @@
       "cover": "covers/8497663903.jpg",
       "pages": 336,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8497663903?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 5 Apr 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/23277298",
+      "readAt": "Sun, 5 Apr 2026 00:00:00 +0000",
+      "id": "8497663903"
     },
     {
       "title": "Star Wars: Allegiance",
@@ -395,8 +517,9 @@
       "cover": "covers/8484311026.jpg",
       "pages": 324,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8484311026?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 30 Mar 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/35414",
+      "readAt": "Mon, 30 Mar 2026 00:00:00 +0000",
+      "id": "8484311026"
     },
     {
       "title": "Deep Navigation",
@@ -404,8 +527,9 @@
       "cover": "covers/8444559496.jpg",
       "pages": 336,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8444559496?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 16 Mar 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/7944347",
+      "readAt": "Mon, 16 Mar 2026 00:00:00 +0000",
+      "id": "8444559496"
     },
     {
       "title": "The Web Beneath the Waves: The Fragile Cables that Connect our World",
@@ -413,8 +537,9 @@
       "cover": "covers/8408564983.jpg",
       "pages": 121,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8408564983?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 2 Mar 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/228457397",
+      "readAt": "Mon, 2 Mar 2026 00:00:00 +0000",
+      "id": "8408564983"
     },
     {
       "title": "Liftoff: Elon Musk and the Desperate Early Days That Launched SpaceX",
@@ -422,8 +547,9 @@
       "cover": "covers/8383364568.jpg",
       "pages": 288,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/8383364568?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 22 Feb 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/53402132",
+      "readAt": "Sun, 22 Feb 2026 00:00:00 +0000",
+      "id": "8383364568"
     },
     {
       "title": "The Dispossessed: An Ambiguous Utopia",
@@ -431,8 +557,9 @@
       "cover": "covers/8372677030.jpg",
       "pages": 387,
       "rating": 2,
-      "link": "https://www.goodreads.com/review/show/8372677030?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 19 Feb 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/13651",
+      "readAt": "Thu, 19 Feb 2026 00:00:00 +0000",
+      "id": "8372677030"
     },
     {
       "title": "The Founders: The Story of Paypal and the Entrepreneurs Who Shaped Silicon Valley",
@@ -440,8 +567,19 @@
       "cover": "covers/8339801584.jpg",
       "pages": 496,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/8339801584?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 7 Feb 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/54304287",
+      "readAt": "Sat, 7 Feb 2026 00:00:00 +0000",
+      "id": "8339801584"
+    },
+    {
+      "title": "Breakneck: China's Quest to Engineer the Future",
+      "author": "Dan  Wang",
+      "cover": "covers/8296019008.jpg",
+      "pages": 275,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/228185703",
+      "readAt": "Wed, 4 Feb 2026 00:00:00 +0000",
+      "id": "8296019008"
     },
     {
       "title": "Abundance",
@@ -449,8 +587,9 @@
       "cover": "covers/8294719000.jpg",
       "pages": 304,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8294719000?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 24 Jan 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/176444106",
+      "readAt": "Sat, 24 Jan 2026 00:00:00 +0000",
+      "id": "8294719000"
     },
     {
       "title": "The Poppy War (The Poppy War, #1)",
@@ -458,17 +597,9 @@
       "cover": "covers/8284164699.jpg",
       "pages": 545,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8284164699?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 20 Jan 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Why Nations Fail: The Origins of Power, Prosperity, and Poverty",
-      "author": "Daron Acemoğlu",
-      "cover": "covers/8031713378.jpg",
-      "pages": 556,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8031713378?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 28 Dec 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/35068705",
+      "readAt": "Tue, 20 Jan 2026 00:00:00 +0000",
+      "id": "8284164699"
     },
     {
       "title": "Ghost Flames: Life and Death in a Hidden War, Korea 1950-1953",
@@ -476,8 +607,9 @@
       "cover": "covers/8281509840.jpg",
       "pages": 528,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8281509840?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 20 Jan 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/53054971",
+      "readAt": "Tue, 20 Jan 2026 00:00:00 +0000",
+      "id": "8281509840"
     },
     {
       "title": "The Science of Spin: How Rotational Forces Affect Everything from Your Body to Jet Engines to the Weather",
@@ -485,8 +617,9 @@
       "cover": "covers/8223471770.jpg",
       "pages": 288,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8223471770?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 4 Jan 2026 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/62919899",
+      "readAt": "Sun, 4 Jan 2026 00:00:00 +0000",
+      "id": "8223471770"
     },
     {
       "title": "Invisible Planets: Contemporary Chinese Science Fiction in Translation",
@@ -494,8 +627,19 @@
       "cover": "covers/8200561213.jpg",
       "pages": 383,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8200561213?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 31 Dec 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/28220730",
+      "readAt": "Wed, 31 Dec 2025 00:00:00 +0000",
+      "id": "8200561213"
+    },
+    {
+      "title": "Why Nations Fail: The Origins of Power, Prosperity, and Poverty",
+      "author": "Daron Acemoğlu",
+      "cover": "covers/8031713378.jpg",
+      "pages": 556,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/227805553",
+      "readAt": "Sun, 28 Dec 2025 00:00:00 +0000",
+      "id": "8031713378"
     },
     {
       "title": "LeBron",
@@ -503,8 +647,9 @@
       "cover": "covers/8156103935.jpg",
       "pages": 0,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/8156103935?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 18 Dec 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/61271823",
+      "readAt": "Thu, 18 Dec 2025 00:00:00 +0000",
+      "id": "8156103935"
     },
     {
       "title": "The Mask of Fear (Star Wars: Reign of the Empire, #1)",
@@ -512,8 +657,9 @@
       "cover": "covers/8122473498.jpg",
       "pages": 496,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8122473498?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 4 Dec 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/210213729",
+      "readAt": "Thu, 4 Dec 2025 00:00:00 +0000",
+      "id": "8122473498"
     },
     {
       "title": "Rationality",
@@ -521,8 +667,9 @@
       "cover": "covers/8111042587.jpg",
       "pages": 432,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8111042587?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 30 Nov 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/56224080",
+      "readAt": "Sun, 30 Nov 2025 00:00:00 +0000",
+      "id": "8111042587"
     },
     {
       "title": "\"Surely You're Joking, Mr. Feynman!\": Adventures of a Curious Character",
@@ -530,8 +677,9 @@
       "cover": "covers/8083599113.jpg",
       "pages": 400,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/8083599113?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 19 Nov 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/35167685",
+      "readAt": "Wed, 19 Nov 2025 00:00:00 +0000",
+      "id": "8083599113"
     },
     {
       "title": "Shroud",
@@ -539,17 +687,9 @@
       "cover": "covers/7853336480.jpg",
       "pages": 453,
       "rating": 0,
-      "link": "https://www.goodreads.com/review/show/7853336480?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 6 Nov 2025 00:00:00 +0000"
-    },
-    {
-      "title": "Shroud",
-      "author": "Adrian Tchaikovsky",
-      "cover": "covers/8051317555.jpg",
-      "pages": 436,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8051317555?utm_medium=api&utm_source=rss",
-      "readAt": null
+      "link": "https://www.goodreads.com/book/show/230237860",
+      "readAt": "Thu, 6 Nov 2025 00:00:00 +0000",
+      "id": "7853336480"
     },
     {
       "title": "Elder Race (Elder Race #1)",
@@ -557,8 +697,9 @@
       "cover": "covers/8023576686.jpg",
       "pages": 204,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8023576686?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 30 Oct 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/56815367",
+      "readAt": "Thu, 30 Oct 2025 00:00:00 +0000",
+      "id": "8023576686"
     },
     {
       "title": "Recursion",
@@ -566,8 +707,9 @@
       "cover": "covers/8020945998.jpg",
       "pages": 329,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/8020945998?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 25 Oct 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/42046112",
+      "readAt": "Sat, 25 Oct 2025 00:00:00 +0000",
+      "id": "8020945998"
     },
     {
       "title": "1493: Uncovering the New World Columbus Created",
@@ -575,8 +717,9 @@
       "cover": "covers/7963524864.jpg",
       "pages": 535,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7963524864?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 2 Oct 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/9862761",
+      "readAt": "Thu, 2 Oct 2025 00:00:00 +0000",
+      "id": "7963524864"
     },
     {
       "title": "Air-Borne: The Hidden History of the Life We Breathe",
@@ -584,8 +727,9 @@
       "cover": "covers/7879505601.jpg",
       "pages": 496,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7879505601?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 30 Aug 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/216662304",
+      "readAt": "Sat, 30 Aug 2025 00:00:00 +0000",
+      "id": "7879505601"
     },
     {
       "title": "Project Hail Mary",
@@ -593,8 +737,9 @@
       "cover": "covers/7844805404.jpg",
       "pages": 482,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7844805404?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 21 Aug 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/222697645",
+      "readAt": "Thu, 21 Aug 2025 00:00:00 +0000",
+      "id": "7844805404"
     },
     {
       "title": "Hillbilly Elegy: A Memoir of a Family and Culture in Crisis",
@@ -602,8 +747,9 @@
       "cover": "covers/7822157052.jpg",
       "pages": 274,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7822157052?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 18 Aug 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/38358610",
+      "readAt": "Mon, 18 Aug 2025 00:00:00 +0000",
+      "id": "7822157052"
     },
     {
       "title": "Islands of Abandonment: Life in the Post-Human Landscape",
@@ -611,8 +757,9 @@
       "cover": "covers/7827106724.jpg",
       "pages": 376,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7827106724?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 13 Aug 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/41830657",
+      "readAt": "Wed, 13 Aug 2025 00:00:00 +0000",
+      "id": "7827106724"
     },
     {
       "title": "Stories of Your Life and Others",
@@ -620,8 +767,9 @@
       "cover": "covers/7819134698.jpg",
       "pages": 281,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7819134698?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 10 Aug 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/223380",
+      "readAt": "Sun, 10 Aug 2025 00:00:00 +0000",
+      "id": "7819134698"
     },
     {
       "title": "Into the Light (Star Wars: The High Republic)",
@@ -629,8 +777,9 @@
       "cover": "covers/7810743142.jpg",
       "pages": 368,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7810743142?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 7 Aug 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/215808125",
+      "readAt": "Thu, 7 Aug 2025 00:00:00 +0000",
+      "id": "7810743142"
     },
     {
       "title": "Nightfall and Other Stories",
@@ -638,8 +787,9 @@
       "cover": "covers/7805957498.jpg",
       "pages": 350,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7805957498?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 6 Aug 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/70771",
+      "readAt": "Wed, 6 Aug 2025 00:00:00 +0000",
+      "id": "7805957498"
     },
     {
       "title": "Tempest Breaker (Star Wars: The High Republic)",
@@ -647,8 +797,9 @@
       "cover": "covers/7772852887.jpg",
       "pages": 7,
       "rating": 3,
-      "link": "https://www.goodreads.com/review/show/7772852887?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 26 Jul 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/209636194",
+      "readAt": "Sat, 26 Jul 2025 00:00:00 +0000",
+      "id": "7772852887"
     },
     {
       "title": "Revelation Space (The Inhibitor Sequence, #1)",
@@ -656,8 +807,9 @@
       "cover": "covers/7767161867.jpg",
       "pages": 585,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7767161867?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 24 Jul 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/89187",
+      "readAt": "Thu, 24 Jul 2025 00:00:00 +0000",
+      "id": "7767161867"
     },
     {
       "title": "1491: New Revelations of the Americas Before Columbus",
@@ -665,8 +817,9 @@
       "cover": "covers/7763453530.jpg",
       "pages": 563,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7763453530?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 22 Jul 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/39020",
+      "readAt": "Tue, 22 Jul 2025 00:00:00 +0000",
+      "id": "7763453530"
     },
     {
       "title": "Beyond the Aquila Rift: The Best of Alastair Reynolds",
@@ -674,8 +827,9 @@
       "cover": "covers/7705381851.jpg",
       "pages": 938,
       "rating": 0,
-      "link": "https://www.goodreads.com/review/show/7705381851?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 20 Jul 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/30334284",
+      "readAt": "Sun, 20 Jul 2025 00:00:00 +0000",
+      "id": "7705381851"
     },
     {
       "title": "The Doors of Eden",
@@ -683,8 +837,9 @@
       "cover": "covers/7716713468.jpg",
       "pages": 608,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7716713468?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 14 Jul 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/53546927",
+      "readAt": "Mon, 14 Jul 2025 00:00:00 +0000",
+      "id": "7716713468"
     },
     {
       "title": "The Wages of Destruction: The Making and Breaking of the Nazi Economy",
@@ -692,8 +847,9 @@
       "cover": "covers/7735701449.jpg",
       "pages": 802,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7735701449?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 13 Jul 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/711592",
+      "readAt": "Sun, 13 Jul 2025 00:00:00 +0000",
+      "id": "7735701449"
     },
     {
       "title": "One Day All This Will Be Yours",
@@ -701,8 +857,9 @@
       "cover": "covers/7716058675.jpg",
       "pages": 144,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7716058675?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 5 Jul 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/54303485",
+      "readAt": "Sat, 5 Jul 2025 00:00:00 +0000",
+      "id": "7716058675"
     },
     {
       "title": "Outlive: The Science & Art of Longevity",
@@ -710,17 +867,9 @@
       "cover": "covers/7705390090.jpg",
       "pages": 496,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7705390090?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 2 Jul 2025 00:00:00 +0000"
-    },
-    {
-      "title": "The Anxious Generation: How the Great Rewiring of Childhood Caused an Epidemic of Mental Illness",
-      "author": "Jonathan Haidt",
-      "cover": "covers/7584359283.jpg",
-      "pages": 385,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7584359283?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 20 May 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/61153739",
+      "readAt": "Wed, 2 Jul 2025 00:00:00 +0000",
+      "id": "7705390090"
     },
     {
       "title": "The Wizard and the Prophet: Two Remarkable Scientists and Their Dueling Visions to Shape Tomorrow's World",
@@ -728,8 +877,9 @@
       "cover": "covers/7675357724.jpg",
       "pages": 640,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7675357724?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 22 Jun 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/34959327",
+      "readAt": "Sun, 22 Jun 2025 00:00:00 +0000",
+      "id": "7675357724"
     },
     {
       "title": "Orbital",
@@ -737,8 +887,9 @@
       "cover": "covers/7648399035.jpg",
       "pages": 224,
       "rating": 2,
-      "link": "https://www.goodreads.com/review/show/7648399035?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 12 Jun 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/123136728",
+      "readAt": "Thu, 12 Jun 2025 00:00:00 +0000",
+      "id": "7648399035"
     },
     {
       "title": "The Zoologist's Guide to the Galaxy: What Animals on Earth Reveal about Aliens – and Ourselves",
@@ -746,8 +897,9 @@
       "cover": "covers/7638009039.jpg",
       "pages": 356,
       "rating": 3,
-      "link": "https://www.goodreads.com/review/show/7638009039?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 8 Jun 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/52770736",
+      "readAt": "Sun, 8 Jun 2025 00:00:00 +0000",
+      "id": "7638009039"
     },
     {
       "title": "The Case Against the Supreme Court",
@@ -755,8 +907,19 @@
       "cover": "covers/7611942797.jpg",
       "pages": 400,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7611942797?utm_medium=api&utm_source=rss",
-      "readAt": "Fri, 30 May 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/20821099",
+      "readAt": "Fri, 30 May 2025 00:00:00 +0000",
+      "id": "7611942797"
+    },
+    {
+      "title": "The Anxious Generation: How the Great Rewiring of Childhood Caused an Epidemic of Mental Illness",
+      "author": "Jonathan Haidt",
+      "cover": "covers/7584359283.jpg",
+      "pages": 385,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/171681821",
+      "readAt": "Tue, 20 May 2025 00:00:00 +0000",
+      "id": "7584359283"
     },
     {
       "title": "Star Wars:  The Living Force",
@@ -764,8 +927,9 @@
       "cover": "covers/7570905119.jpg",
       "pages": 432,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7570905119?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 15 May 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/195267496",
+      "readAt": "Thu, 15 May 2025 00:00:00 +0000",
+      "id": "7570905119"
     },
     {
       "title": "Inquisitor: Rise of the Red Blade (Star Wars)",
@@ -773,8 +937,9 @@
       "cover": "covers/7559957582.jpg",
       "pages": 343,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7559957582?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 11 May 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/62802781",
+      "readAt": "Sun, 11 May 2025 00:00:00 +0000",
+      "id": "7559957582"
     },
     {
       "title": "The Great Mistake: How We Wrecked Public Universities and How We Can Fix Them (Critical University Studies)",
@@ -782,8 +947,9 @@
       "cover": "covers/7454087381.jpg",
       "pages": 435,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7454087381?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 1 May 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/57869474",
+      "readAt": "Thu, 1 May 2025 00:00:00 +0000",
+      "id": "7454087381"
     },
     {
       "title": "Playground",
@@ -791,8 +957,9 @@
       "cover": "covers/7515119992.jpg",
       "pages": 381,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7515119992?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 24 Apr 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/205478762",
+      "readAt": "Thu, 24 Apr 2025 00:00:00 +0000",
+      "id": "7515119992"
     },
     {
       "title": "The Adventures of Amina al-Sirafi (Amina al-Sirafi, #1)",
@@ -800,8 +967,9 @@
       "cover": "covers/7503708974.jpg",
       "pages": 483,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7503708974?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 20 Apr 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/61294937",
+      "readAt": "Sun, 20 Apr 2025 00:00:00 +0000",
+      "id": "7503708974"
     },
     {
       "title": "Color: A Natural History of the Palette",
@@ -809,8 +977,9 @@
       "cover": "covers/7495001902.jpg",
       "pages": 448,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7495001902?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 16 Apr 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/19596",
+      "readAt": "Wed, 16 Apr 2025 00:00:00 +0000",
+      "id": "7495001902"
     },
     {
       "title": "The Icarus Coda (The Icarus Saga, #6)",
@@ -818,8 +987,9 @@
       "cover": "covers/7476538163.jpg",
       "pages": 400,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7476538163?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 9 Apr 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/214565606",
+      "readAt": "Wed, 9 Apr 2025 00:00:00 +0000",
+      "id": "7476538163"
     },
     {
       "title": "Children of Memory (Children of Time, #3)",
@@ -827,17 +997,9 @@
       "cover": "covers/7416493201.jpg",
       "pages": 489,
       "rating": 0,
-      "link": "https://www.goodreads.com/review/show/7416493201?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 31 Mar 2025 00:00:00 +0000"
-    },
-    {
-      "title": "Children of Memory (Children of Time, #3)",
-      "author": "Adrian Tchaikovsky",
-      "cover": "covers/7452335222.jpg",
-      "pages": 486,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7452335222?utm_medium=api&utm_source=rss",
-      "readAt": null
+      "link": "https://www.goodreads.com/book/show/61344353",
+      "readAt": "Mon, 31 Mar 2025 00:00:00 +0000",
+      "id": "7416493201"
     },
     {
       "title": "The Good Virus: The Amazing Story and Forgotten Promise of the Phage",
@@ -845,17 +1007,9 @@
       "cover": "covers/7440263951.jpg",
       "pages": 400,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7440263951?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 27 Mar 2025 00:00:00 +0000"
-    },
-    {
-      "title": "Children of Ruin (Children of Time, #2)",
-      "author": "Adrian Tchaikovsky",
-      "cover": "covers/7388458991.jpg",
-      "pages": 576,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7388458991?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 18 Mar 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/62586006",
+      "readAt": "Thu, 27 Mar 2025 00:00:00 +0000",
+      "id": "7440263951"
     },
     {
       "title": "House of Suns",
@@ -863,8 +1017,19 @@
       "cover": "covers/7413782880.jpg",
       "pages": 512,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7413782880?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 18 Mar 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/1126719",
+      "readAt": "Tue, 18 Mar 2025 00:00:00 +0000",
+      "id": "7413782880"
+    },
+    {
+      "title": "Children of Ruin (Children of Time, #2)",
+      "author": "Adrian Tchaikovsky",
+      "cover": "covers/7388458991.jpg",
+      "pages": 576,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/41742154",
+      "readAt": "Tue, 18 Mar 2025 00:00:00 +0000",
+      "id": "7388458991"
     },
     {
       "title": "Life on Earth",
@@ -872,17 +1037,9 @@
       "cover": "covers/7390836523.jpg",
       "pages": 319,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7390836523?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 10 Mar 2025 00:00:00 +0000"
-    },
-    {
-      "title": "Artemis",
-      "author": "Andy Weir",
-      "cover": "covers/7350758488.jpg",
-      "pages": 305,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7350758488?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 20 Feb 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/1027910",
+      "readAt": "Mon, 10 Mar 2025 00:00:00 +0000",
+      "id": "7390836523"
     },
     {
       "title": "War",
@@ -890,17 +1047,19 @@
       "cover": "covers/7387583959.jpg",
       "pages": 448,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7387583959?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 8 Mar 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/217217007",
+      "readAt": "Sat, 8 Mar 2025 00:00:00 +0000",
+      "id": "7387583959"
     },
     {
-      "title": "Children of Time (Children of Time, #1)",
-      "author": "Adrian Tchaikovsky",
-      "cover": "covers/7350760712.jpg",
-      "pages": 600,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7350760712?utm_medium=api&utm_source=rss",
-      "readAt": null
+      "title": "Artemis",
+      "author": "Andy Weir",
+      "cover": "covers/7350758488.jpg",
+      "pages": 305,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/34928122",
+      "readAt": "Thu, 20 Feb 2025 00:00:00 +0000",
+      "id": "7350758488"
     },
     {
       "title": "Science in the Soul: Selected Writings of a Passionate Rationalist",
@@ -908,8 +1067,9 @@
       "cover": "covers/7318446320.jpg",
       "pages": 439,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7318446320?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 13 Feb 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/33192011",
+      "readAt": "Thu, 13 Feb 2025 00:00:00 +0000",
+      "id": "7318446320"
     },
     {
       "title": "Alien Clay",
@@ -917,8 +1077,9 @@
       "cover": "covers/7305543132.jpg",
       "pages": 396,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7305543132?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 9 Feb 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/195443798",
+      "readAt": "Sun, 9 Feb 2025 00:00:00 +0000",
+      "id": "7305543132"
     },
     {
       "title": "Pattern Breakers: Why Some Start-Ups Change the Future",
@@ -926,8 +1087,9 @@
       "cover": "covers/7294475172.jpg",
       "pages": 255,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7294475172?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 4 Feb 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/201757917",
+      "readAt": "Tue, 4 Feb 2025 00:00:00 +0000",
+      "id": "7294475172"
     },
     {
       "title": "The Rise of Endymion (Hyperion Cantos, #4)",
@@ -935,8 +1097,9 @@
       "cover": "covers/7251453103.jpg",
       "pages": 722,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7251453103?utm_medium=api&utm_source=rss",
-      "readAt": "Fri, 24 Jan 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/10294362",
+      "readAt": "Fri, 24 Jan 2025 00:00:00 +0000",
+      "id": "7251453103"
     },
     {
       "title": "The Icarus Needle (The Icarus Saga, #5)",
@@ -944,8 +1107,9 @@
       "cover": "covers/7231194982.jpg",
       "pages": 336,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7231194982?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 18 Jan 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/207298476",
+      "readAt": "Sat, 18 Jan 2025 00:00:00 +0000",
+      "id": "7231194982"
     },
     {
       "title": "Playing with Reality: How Games Have Shaped Our World",
@@ -953,8 +1117,9 @@
       "cover": "covers/7219407439.jpg",
       "pages": 368,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7219407439?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 15 Jan 2025 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/200206308",
+      "readAt": "Wed, 15 Jan 2025 00:00:00 +0000",
+      "id": "7219407439"
     },
     {
       "title": "Empire of Ants: The Hidden  World and Extraordinary Lives of Earth's Tiny Conquerors",
@@ -962,359 +1127,9 @@
       "cover": "covers/7192518023.jpg",
       "pages": 352,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7192518023?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 8 Jan 2025 00:00:00 +0000"
-    },
-    {
-      "title": "The Icarus Changeling (The Icarus Saga, #4)",
-      "author": "Timothy Zahn",
-      "cover": "covers/6924755552.jpg",
-      "pages": 320,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6924755552?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 1 Oct 2024 00:00:00 +0000"
-    },
-    {
-      "title": "The Icarus Job (The Icarus Saga, #3)",
-      "author": "Timothy Zahn",
-      "cover": "covers/6907178800.jpg",
-      "pages": 320,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6907178800?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 1 Oct 2024 00:00:00 +0000"
-    },
-    {
-      "title": "The Icarus Twin (The Icarus Saga, #2)",
-      "author": "Timothy Zahn",
-      "cover": "covers/6814252128.jpg",
-      "pages": 320,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6814252128?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 1 Sep 2024 00:00:00 +0000"
-    },
-    {
-      "title": "A New Dawn (Star Wars)",
-      "author": "John Jackson Miller",
-      "cover": "covers/6741706532.jpg",
-      "pages": 367,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6741706532?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 1 Aug 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Temptation of the Force (Star Wars: The High Republic)",
-      "author": "Tessa  Gratton",
-      "cover": "covers/6715274086.jpg",
-      "pages": 448,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6715274086?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 1 Jul 2024 00:00:00 +0000"
-    },
-    {
-      "title": "The Last Colony (Old Man's War, #3)",
-      "author": "John Scalzi",
-      "cover": "covers/6535766223.jpg",
-      "pages": 320,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6535766223?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 1 May 2024 00:00:00 +0000"
-    },
-    {
-      "title": "The Fallen Star (Star Wars: The High Republic)",
-      "author": "Claudia Gray",
-      "cover": "covers/6591893153.jpg",
-      "pages": 345,
-      "rating": 3,
-      "link": "https://www.goodreads.com/review/show/6591893153?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 1 Jun 2024 00:00:00 +0000"
-    },
-    {
-      "title": "To Hold Up the Sky",
-      "author": "Liu Cixin",
-      "cover": "covers/6959871573.jpg",
-      "pages": 336,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6959871573?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 1 Oct 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Cataclysm (Star Wars: The High Republic)",
-      "author": "Lydia Kang",
-      "cover": "covers/6879421647.jpg",
-      "pages": 394,
-      "rating": 3,
-      "link": "https://www.goodreads.com/review/show/6879421647?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 1 Sep 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Think Again: The Power of Knowing What You Don't Know",
-      "author": "Adam  Grant",
-      "cover": "covers/6718877802.jpg",
-      "pages": 307,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6718877802?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 1 Jul 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Supercommunicators: How to Unlock the Secret Language of Connection",
-      "author": "Charles Duhigg",
-      "cover": "covers/6503266430.jpg",
-      "pages": 320,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6503266430?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 1 May 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Light of the Jedi (Star Wars: The High Republic)",
-      "author": "Charles Soule",
-      "cover": "covers/6734578849.jpg",
-      "pages": 380,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6734578849?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 1 Aug 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Becoming",
-      "author": "Michelle Obama",
-      "cover": "covers/6794962179.jpg",
-      "pages": 448,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6794962179?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 1 Aug 2024 00:00:00 +0000"
-    },
-    {
-      "title": "The Light We Carry: Overcoming in Uncertain Times",
-      "author": "Michelle Obama",
-      "cover": "covers/6845743369.jpg",
-      "pages": 319,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6845743369?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 1 Sep 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Hyperion (Hyperion Cantos, #1)",
-      "author": "Dan Simmons",
-      "cover": "covers/6589732436.jpg",
-      "pages": 482,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6589732436?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 1 Jun 2024 00:00:00 +0000"
-    },
-    {
-      "title": "The Human Division (Old Man's War, #5)",
-      "author": "John Scalzi",
-      "cover": "covers/6609507989.jpg",
-      "pages": 431,
-      "rating": 3,
-      "link": "https://www.goodreads.com/review/show/6609507989?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 1 Jun 2024 00:00:00 +0000"
-    },
-    {
-      "title": "The Rising Storm (Star Wars: The High Republic)",
-      "author": "Cavan Scott",
-      "cover": "covers/6587997013.jpg",
-      "pages": 430,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6587997013?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 1 Jun 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Ignition!: An informal history of liquid rocket propellants",
-      "author": "John Drury Clark",
-      "cover": "covers/6560691795.jpg",
-      "pages": 214,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6560691795?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 1 Jun 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Hyperspace: A Scientific Odyssey Through Parallel Universes, Time Warps, and the Tenth Dimension",
-      "author": "Michio Kaku",
-      "cover": "covers/6483495671.jpg",
-      "pages": 359,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6483495671?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 1 May 2024 00:00:00 +0000"
-    },
-    {
-      "title": "The Ghost Brigades (Old Man's War, #2)",
-      "author": "John Scalzi",
-      "cover": "covers/6463121965.jpg",
-      "pages": 343,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6463121965?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 1 Apr 2024 00:00:00 +0000"
-    },
-    {
-      "title": "A History of the United States in Five Crashes: Stock Market Meltdowns That Defined a Nation",
-      "author": "Scott Nations",
-      "cover": "covers/6372906568.jpg",
-      "pages": 352,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6372906568?utm_medium=api&utm_source=rss",
-      "readAt": "Fri, 1 Mar 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Old Man's War (Old Man's War, #1)",
-      "author": "John Scalzi",
-      "cover": "covers/6358746828.jpg",
-      "pages": 318,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6358746828?utm_medium=api&utm_source=rss",
-      "readAt": "Fri, 1 Mar 2024 00:00:00 +0000"
-    },
-    {
-      "title": "The Eye of Darkness",
-      "author": "George Mann",
-      "cover": "covers/6419301199.jpg",
-      "pages": 416,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6419301199?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 1 Apr 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones",
-      "author": "James Clear",
-      "cover": "covers/6318508782.jpg",
-      "pages": 319,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6318508782?utm_medium=api&utm_source=rss",
-      "readAt": "Fri, 1 Mar 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Spineless: The Science of Jellyfish and the Art of Growing a Backbone",
-      "author": "Juli Berwald",
-      "cover": "covers/6291765857.jpg",
-      "pages": 336,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6291765857?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 1 Feb 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Star Wars: Specter of the Past (The Hand of Thrawn Duology, #1)",
-      "author": "Timothy Zahn",
-      "cover": "covers/6223714019.jpg",
-      "pages": 386,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6223714019?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 1 Feb 2024 00:00:00 +0000"
-    },
-    {
-      "title": "The Consuming Fire (The Interdependency, #2)",
-      "author": "John Scalzi",
-      "cover": "covers/6269146525.jpg",
-      "pages": 304,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6269146525?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 1 Feb 2024 00:00:00 +0000"
-    },
-    {
-      "title": "The Icarus Hunt (The Icarus Saga, #0)",
-      "author": "Timothy Zahn",
-      "cover": "covers/6271765847.jpg",
-      "pages": 459,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6271765847?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 1 Feb 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Aftermath (Star Wars: Aftermath, #1)",
-      "author": "Chuck Wendig",
-      "cover": "covers/6266779435.jpg",
-      "pages": 366,
-      "rating": 3,
-      "link": "https://www.goodreads.com/review/show/6266779435?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 1 Feb 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Star Wars: Vision of the Future (The Hand of Thrawn Duology, #2)",
-      "author": "Timothy Zahn",
-      "cover": "covers/6229315168.jpg",
-      "pages": 520,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6229315168?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 1 Jan 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Star Wars: Survivor's Quest",
-      "author": "Timothy Zahn",
-      "cover": "covers/6190810908.jpg",
-      "pages": 480,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6190810908?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 1 Jan 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Star Wars: Outbound Flight",
-      "author": "Timothy Zahn",
-      "cover": "covers/6179503025.jpg",
-      "pages": 480,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6179503025?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 1 Jan 2024 00:00:00 +0000"
-    },
-    {
-      "title": "The Collapsing Empire (The Interdependency, #1)",
-      "author": "John Scalzi",
-      "cover": "covers/6140413825.jpg",
-      "pages": 336,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6140413825?utm_medium=api&utm_source=rss",
-      "readAt": "Mon, 1 Jan 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Convergence (Star Wars: The High Republic)",
-      "author": "Zoraida Córdova",
-      "cover": "covers/6971639950.jpg",
-      "pages": 340,
-      "rating": 3,
-      "link": "https://www.goodreads.com/review/show/6971639950?utm_medium=api&utm_source=rss",
-      "readAt": "Fri, 1 Nov 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Endymion (Hyperion Cantos, #3)",
-      "author": "Dan Simmons",
-      "cover": "covers/7003919872.jpg",
-      "pages": 563,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7003919872?utm_medium=api&utm_source=rss",
-      "readAt": "Fri, 1 Nov 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Shards of Earth (The Final Architecture, #1)",
-      "author": "Adrian Tchaikovsky",
-      "cover": "covers/7066517107.jpg",
-      "pages": 0,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7066517107?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 7 Dec 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Dream: The Life and Legacy of Hakeem Olajuwon",
-      "author": "Mirin Fader",
-      "cover": "covers/7085371098.jpg",
-      "pages": 400,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7085371098?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 14 Dec 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Co-Intelligence: Living and Working with AI",
-      "author": "Ethan Mollick",
-      "cover": "covers/7109108716.jpg",
-      "pages": 243,
-      "rating": 0,
-      "link": "https://www.goodreads.com/review/show/7109108716?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 22 Dec 2024 00:00:00 +0000"
-    },
-    {
-      "title": "Eyes of the Void (The Final Architecture, #2)",
-      "author": "Adrian Tchaikovsky",
-      "cover": "covers/7109109612.jpg",
-      "pages": 596,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7109109612?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 22 Dec 2024 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/56067522",
+      "readAt": "Wed, 8 Jan 2025 00:00:00 +0000",
+      "id": "7192518023"
     },
     {
       "title": "Lords of Uncreation (The Final Architecture, #3)",
@@ -1322,8 +1137,9 @@
       "cover": "covers/7128301657.jpg",
       "pages": 608,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7128301657?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 28 Dec 2024 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/62315578",
+      "readAt": "Sat, 28 Dec 2024 00:00:00 +0000",
+      "id": "7128301657"
     },
     {
       "title": "Why We Die: The New Science of Aging and the Quest for Immortality",
@@ -1331,8 +1147,49 @@
       "cover": "covers/7012097257.jpg",
       "pages": 318,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/7012097257?utm_medium=api&utm_source=rss",
-      "readAt": "Sat, 28 Dec 2024 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/179312197",
+      "readAt": "Sat, 28 Dec 2024 00:00:00 +0000",
+      "id": "7012097257"
+    },
+    {
+      "title": "Eyes of the Void (The Final Architecture, #2)",
+      "author": "Adrian Tchaikovsky",
+      "cover": "covers/7109109612.jpg",
+      "pages": 596,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/58950674",
+      "readAt": "Sun, 22 Dec 2024 00:00:00 +0000",
+      "id": "7109109612"
+    },
+    {
+      "title": "Co-Intelligence: Living and Working with AI",
+      "author": "Ethan Mollick",
+      "cover": "covers/7109108716.jpg",
+      "pages": 243,
+      "rating": 0,
+      "link": "https://www.goodreads.com/book/show/198678736",
+      "readAt": "Sun, 22 Dec 2024 00:00:00 +0000",
+      "id": "7109108716"
+    },
+    {
+      "title": "Dream: The Life and Legacy of Hakeem Olajuwon",
+      "author": "Mirin Fader",
+      "cover": "covers/7085371098.jpg",
+      "pages": 400,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/207567737",
+      "readAt": "Sat, 14 Dec 2024 00:00:00 +0000",
+      "id": "7085371098"
+    },
+    {
+      "title": "Shards of Earth (The Final Architecture, #1)",
+      "author": "Adrian Tchaikovsky",
+      "cover": "covers/7066517107.jpg",
+      "pages": 0,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/55278507",
+      "readAt": "Sat, 7 Dec 2024 00:00:00 +0000",
+      "id": "7066517107"
     },
     {
       "title": "The End of All Things (Old Man's War, #6)",
@@ -1340,8 +1197,9 @@
       "cover": "covers/6863498635.jpg",
       "pages": 368,
       "rating": 0,
-      "link": "https://www.goodreads.com/review/show/6863498635?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 17 Nov 2024 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/24661365",
+      "readAt": "Sun, 17 Nov 2024 00:00:00 +0000",
+      "id": "6863498635"
     },
     {
       "title": "Livesuit (The Captive's War, #1.5)",
@@ -1349,17 +1207,59 @@
       "cover": "covers/7011923586.jpg",
       "pages": 90,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/7011923586?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 17 Nov 2024 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/215760525",
+      "readAt": "Sun, 17 Nov 2024 00:00:00 +0000",
+      "id": "7011923586"
     },
     {
-      "title": "The End of All Things (Old Man's War, #6)",
-      "author": "John Scalzi",
-      "cover": "covers/6933925709.jpg",
-      "pages": 380,
+      "title": "Endymion (Hyperion Cantos, #3)",
+      "author": "Dan Simmons",
+      "cover": "covers/7003919872.jpg",
+      "pages": 563,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/3977",
+      "readAt": "Fri, 1 Nov 2024 00:00:00 +0000",
+      "id": "7003919872"
+    },
+    {
+      "title": "Convergence (Star Wars: The High Republic)",
+      "author": "Zoraida Córdova",
+      "cover": "covers/6971639950.jpg",
+      "pages": 340,
+      "rating": 3,
+      "link": "https://www.goodreads.com/book/show/60353769",
+      "readAt": "Fri, 1 Nov 2024 00:00:00 +0000",
+      "id": "6971639950"
+    },
+    {
+      "title": "To Hold Up the Sky",
+      "author": "Liu Cixin",
+      "cover": "covers/6959871573.jpg",
+      "pages": 336,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6933925709?utm_medium=api&utm_source=rss",
-      "readAt": null
+      "link": "https://www.goodreads.com/book/show/49247266",
+      "readAt": "Tue, 1 Oct 2024 00:00:00 +0000",
+      "id": "6959871573"
+    },
+    {
+      "title": "The Icarus Job (The Icarus Saga, #3)",
+      "author": "Timothy Zahn",
+      "cover": "covers/6907178800.jpg",
+      "pages": 320,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/176443737",
+      "readAt": "Tue, 1 Oct 2024 00:00:00 +0000",
+      "id": "6907178800"
+    },
+    {
+      "title": "The Icarus Changeling (The Icarus Saga, #4)",
+      "author": "Timothy Zahn",
+      "cover": "covers/6924755552.jpg",
+      "pages": 320,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/199798707",
+      "readAt": "Tue, 1 Oct 2024 00:00:00 +0000",
+      "id": "6924755552"
     },
     {
       "title": "The Mercy of Gods (The Captive's War, #1)",
@@ -1367,8 +1267,69 @@
       "cover": "covers/6848079453.jpg",
       "pages": 423,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6848079453?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 19 Sep 2024 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/202110188",
+      "readAt": "Thu, 19 Sep 2024 00:00:00 +0000",
+      "id": "6848079453"
+    },
+    {
+      "title": "Cataclysm (Star Wars: The High Republic)",
+      "author": "Lydia Kang",
+      "cover": "covers/6879421647.jpg",
+      "pages": 394,
+      "rating": 3,
+      "link": "https://www.goodreads.com/book/show/61213099",
+      "readAt": "Sun, 1 Sep 2024 00:00:00 +0000",
+      "id": "6879421647"
+    },
+    {
+      "title": "The Light We Carry: Overcoming in Uncertain Times",
+      "author": "Michelle Obama",
+      "cover": "covers/6845743369.jpg",
+      "pages": 319,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/61355265",
+      "readAt": "Sun, 1 Sep 2024 00:00:00 +0000",
+      "id": "6845743369"
+    },
+    {
+      "title": "The Icarus Twin (The Icarus Saga, #2)",
+      "author": "Timothy Zahn",
+      "cover": "covers/6814252128.jpg",
+      "pages": 320,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/101161880",
+      "readAt": "Sun, 1 Sep 2024 00:00:00 +0000",
+      "id": "6814252128"
+    },
+    {
+      "title": "A New Dawn (Star Wars)",
+      "author": "John Jackson Miller",
+      "cover": "covers/6741706532.jpg",
+      "pages": 367,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/20262705",
+      "readAt": "Thu, 1 Aug 2024 00:00:00 +0000",
+      "id": "6741706532"
+    },
+    {
+      "title": "Becoming",
+      "author": "Michelle Obama",
+      "cover": "covers/6794962179.jpg",
+      "pages": 448,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/38746485",
+      "readAt": "Thu, 1 Aug 2024 00:00:00 +0000",
+      "id": "6794962179"
+    },
+    {
+      "title": "Light of the Jedi (Star Wars: The High Republic)",
+      "author": "Charles Soule",
+      "cover": "covers/6734578849.jpg",
+      "pages": 380,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/51637946",
+      "readAt": "Thu, 1 Aug 2024 00:00:00 +0000",
+      "id": "6734578849"
     },
     {
       "title": "The Fall of Hyperion (Hyperion Cantos, #2)",
@@ -1376,8 +1337,129 @@
       "cover": "covers/6656716658.jpg",
       "pages": 676,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6656716658?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 9 Jul 2024 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/10429950",
+      "readAt": "Tue, 9 Jul 2024 00:00:00 +0000",
+      "id": "6656716658"
+    },
+    {
+      "title": "Think Again: The Power of Knowing What You Don't Know",
+      "author": "Adam  Grant",
+      "cover": "covers/6718877802.jpg",
+      "pages": 307,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/55539565",
+      "readAt": "Mon, 1 Jul 2024 00:00:00 +0000",
+      "id": "6718877802"
+    },
+    {
+      "title": "Temptation of the Force (Star Wars: The High Republic)",
+      "author": "Tessa  Gratton",
+      "cover": "covers/6715274086.jpg",
+      "pages": 448,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/201102251",
+      "readAt": "Mon, 1 Jul 2024 00:00:00 +0000",
+      "id": "6715274086"
+    },
+    {
+      "title": "Ignition!: An informal history of liquid rocket propellants",
+      "author": "John Drury Clark",
+      "cover": "covers/6560691795.jpg",
+      "pages": 214,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/677285",
+      "readAt": "Sat, 1 Jun 2024 00:00:00 +0000",
+      "id": "6560691795"
+    },
+    {
+      "title": "Hyperion (Hyperion Cantos, #1)",
+      "author": "Dan Simmons",
+      "cover": "covers/6589732436.jpg",
+      "pages": 482,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/77566",
+      "readAt": "Sat, 1 Jun 2024 00:00:00 +0000",
+      "id": "6589732436"
+    },
+    {
+      "title": "The Human Division (Old Man's War, #5)",
+      "author": "John Scalzi",
+      "cover": "covers/6609507989.jpg",
+      "pages": 431,
+      "rating": 3,
+      "link": "https://www.goodreads.com/book/show/15698479",
+      "readAt": "Sat, 1 Jun 2024 00:00:00 +0000",
+      "id": "6609507989"
+    },
+    {
+      "title": "The Rising Storm (Star Wars: The High Republic)",
+      "author": "Cavan Scott",
+      "cover": "covers/6587997013.jpg",
+      "pages": 430,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/55644027",
+      "readAt": "Sat, 1 Jun 2024 00:00:00 +0000",
+      "id": "6587997013"
+    },
+    {
+      "title": "The Fallen Star (Star Wars: The High Republic)",
+      "author": "Claudia Gray",
+      "cover": "covers/6591893153.jpg",
+      "pages": 345,
+      "rating": 3,
+      "link": "https://www.goodreads.com/book/show/58640884",
+      "readAt": "Sat, 1 Jun 2024 00:00:00 +0000",
+      "id": "6591893153"
+    },
+    {
+      "title": "Hyperspace: A Scientific Odyssey Through Parallel Universes, Time Warps, and the Tenth Dimension",
+      "author": "Michio Kaku",
+      "cover": "covers/6483495671.jpg",
+      "pages": 359,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/33426",
+      "readAt": "Wed, 1 May 2024 00:00:00 +0000",
+      "id": "6483495671"
+    },
+    {
+      "title": "The Last Colony (Old Man's War, #3)",
+      "author": "John Scalzi",
+      "cover": "covers/6535766223.jpg",
+      "pages": 320,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/88071",
+      "readAt": "Wed, 1 May 2024 00:00:00 +0000",
+      "id": "6535766223"
+    },
+    {
+      "title": "Supercommunicators: How to Unlock the Secret Language of Connection",
+      "author": "Charles Duhigg",
+      "cover": "covers/6503266430.jpg",
+      "pages": 320,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/157981748",
+      "readAt": "Wed, 1 May 2024 00:00:00 +0000",
+      "id": "6503266430"
+    },
+    {
+      "title": "The Ghost Brigades (Old Man's War, #2)",
+      "author": "John Scalzi",
+      "cover": "covers/6463121965.jpg",
+      "pages": 343,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/239399",
+      "readAt": "Mon, 1 Apr 2024 00:00:00 +0000",
+      "id": "6463121965"
+    },
+    {
+      "title": "The Eye of Darkness",
+      "author": "George Mann",
+      "cover": "covers/6419301199.jpg",
+      "pages": 416,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/124019528",
+      "readAt": "Mon, 1 Apr 2024 00:00:00 +0000",
+      "id": "6419301199"
     },
     {
       "title": "Fathoms: The World in the Whale",
@@ -1385,17 +1467,39 @@
       "cover": "covers/6192038412.jpg",
       "pages": 352,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6192038412?utm_medium=api&utm_source=rss",
-      "readAt": "Sun, 3 Mar 2024 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/53849384",
+      "readAt": "Sun, 3 Mar 2024 00:00:00 +0000",
+      "id": "6192038412"
     },
     {
-      "title": "Sisters in Law: How Sandra Day O'Connor and Ruth Bader Ginsburg Went to the Supreme Court and Changed the World",
-      "author": "Linda R. Hirshman",
-      "cover": "covers/6140416047.jpg",
-      "pages": 390,
+      "title": "Old Man's War (Old Man's War, #1)",
+      "author": "John Scalzi",
+      "cover": "covers/6358746828.jpg",
+      "pages": 318,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/6140416047?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 17 Jan 2024 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/36510196",
+      "readAt": "Fri, 1 Mar 2024 00:00:00 +0000",
+      "id": "6358746828"
+    },
+    {
+      "title": "A History of the United States in Five Crashes: Stock Market Meltdowns That Defined a Nation",
+      "author": "Scott Nations",
+      "cover": "covers/6372906568.jpg",
+      "pages": 352,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/32075479",
+      "readAt": "Fri, 1 Mar 2024 00:00:00 +0000",
+      "id": "6372906568"
+    },
+    {
+      "title": "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+      "author": "James Clear",
+      "cover": "covers/6318508782.jpg",
+      "pages": 319,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/40121378",
+      "readAt": "Fri, 1 Mar 2024 00:00:00 +0000",
+      "id": "6318508782"
     },
     {
       "title": "The Last Emperox (The Interdependency, #3)",
@@ -1403,8 +1507,59 @@
       "cover": "covers/6284140006.jpg",
       "pages": 308,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6284140006?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 21 Feb 2024 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/45154551",
+      "readAt": "Wed, 21 Feb 2024 00:00:00 +0000",
+      "id": "6284140006"
+    },
+    {
+      "title": "The Icarus Hunt (The Icarus Saga, #0)",
+      "author": "Timothy Zahn",
+      "cover": "covers/6271765847.jpg",
+      "pages": 459,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/192528",
+      "readAt": "Thu, 1 Feb 2024 00:00:00 +0000",
+      "id": "6271765847"
+    },
+    {
+      "title": "Star Wars: Specter of the Past (The Hand of Thrawn Duology, #1)",
+      "author": "Timothy Zahn",
+      "cover": "covers/6223714019.jpg",
+      "pages": 386,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/77787",
+      "readAt": "Thu, 1 Feb 2024 00:00:00 +0000",
+      "id": "6223714019"
+    },
+    {
+      "title": "Aftermath (Star Wars: Aftermath, #1)",
+      "author": "Chuck Wendig",
+      "cover": "covers/6266779435.jpg",
+      "pages": 366,
+      "rating": 3,
+      "link": "https://www.goodreads.com/book/show/25131600",
+      "readAt": "Thu, 1 Feb 2024 00:00:00 +0000",
+      "id": "6266779435"
+    },
+    {
+      "title": "Spineless: The Science of Jellyfish and the Art of Growing a Backbone",
+      "author": "Juli Berwald",
+      "cover": "covers/6291765857.jpg",
+      "pages": 336,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/34758417",
+      "readAt": "Thu, 1 Feb 2024 00:00:00 +0000",
+      "id": "6291765857"
+    },
+    {
+      "title": "The Consuming Fire (The Interdependency, #2)",
+      "author": "John Scalzi",
+      "cover": "covers/6269146525.jpg",
+      "pages": 304,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/34942741",
+      "readAt": "Thu, 1 Feb 2024 00:00:00 +0000",
+      "id": "6269146525"
     },
     {
       "title": "Writing for Busy Readers: Communicate More Effectively in the Real World",
@@ -1412,8 +1567,59 @@
       "cover": "covers/6223705413.jpg",
       "pages": 253,
       "rating": 5,
-      "link": "https://www.goodreads.com/review/show/6223705413?utm_medium=api&utm_source=rss",
-      "readAt": "Wed, 31 Jan 2024 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/125071270",
+      "readAt": "Wed, 31 Jan 2024 00:00:00 +0000",
+      "id": "6223705413"
+    },
+    {
+      "title": "Sisters in Law: How Sandra Day O'Connor and Ruth Bader Ginsburg Went to the Supreme Court and Changed the World",
+      "author": "Linda R. Hirshman",
+      "cover": "covers/6140416047.jpg",
+      "pages": 390,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/24331373",
+      "readAt": "Wed, 17 Jan 2024 00:00:00 +0000",
+      "id": "6140416047"
+    },
+    {
+      "title": "Star Wars: Vision of the Future (The Hand of Thrawn Duology, #2)",
+      "author": "Timothy Zahn",
+      "cover": "covers/6229315168.jpg",
+      "pages": 520,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/77786",
+      "readAt": "Mon, 1 Jan 2024 00:00:00 +0000",
+      "id": "6229315168"
+    },
+    {
+      "title": "Star Wars: Outbound Flight",
+      "author": "Timothy Zahn",
+      "cover": "covers/6179503025.jpg",
+      "pages": 480,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/192523",
+      "readAt": "Mon, 1 Jan 2024 00:00:00 +0000",
+      "id": "6179503025"
+    },
+    {
+      "title": "Star Wars: Survivor's Quest",
+      "author": "Timothy Zahn",
+      "cover": "covers/6190810908.jpg",
+      "pages": 480,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/46623",
+      "readAt": "Mon, 1 Jan 2024 00:00:00 +0000",
+      "id": "6190810908"
+    },
+    {
+      "title": "The Collapsing Empire (The Interdependency, #1)",
+      "author": "John Scalzi",
+      "cover": "covers/6140413825.jpg",
+      "pages": 336,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/30078567",
+      "readAt": "Mon, 1 Jan 2024 00:00:00 +0000",
+      "id": "6140413825"
     },
     {
       "title": "The Sins of Our Fathers (The Expanse #9.5)",
@@ -1421,305 +1627,9 @@
       "cover": "covers/5977788837.jpg",
       "pages": 71,
       "rating": 4,
-      "link": "https://www.goodreads.com/review/show/5977788837?utm_medium=api&utm_source=rss",
-      "readAt": "Tue, 14 Nov 2023 00:00:00 +0000"
-    },
-    {
-      "title": "Making Numbers Count: The Art and Science of Communicating Numbers",
-      "author": "Chip Heath",
-      "cover": "covers/5971795451.jpg",
-      "pages": 224,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/5971795451?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Memory's Legion",
-      "author": "James S.A. Corey",
-      "cover": "covers/5950345279.jpg",
-      "pages": 423,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950345279?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Leviathan Falls (The Expanse, #9)",
-      "author": "James S.A. Corey",
-      "cover": "covers/5950344539.jpg",
-      "pages": 528,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950344539?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Tiamat's Wrath (The Expanse, #8)",
-      "author": "James S.A. Corey",
-      "cover": "covers/5950344426.jpg",
-      "pages": 534,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950344426?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Persepolis Rising (The Expanse, #7)",
-      "author": "James S.A. Corey",
-      "cover": "covers/5950344339.jpg",
-      "pages": 608,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950344339?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Babylon’s Ashes (The Expanse, #6)",
-      "author": "James S.A. Corey",
-      "cover": "covers/5950344233.jpg",
-      "pages": 532,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/5950344233?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Nemesis Games (The Expanse, #5)",
-      "author": "James S.A. Corey",
-      "cover": "covers/5950344080.jpg",
-      "pages": 536,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/5950344080?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Cibola Burn (The Expanse, #4)",
-      "author": "James S.A. Corey",
-      "cover": "covers/5950343895.jpg",
-      "pages": 581,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/5950343895?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Abaddon’s Gate (The Expanse, #3)",
-      "author": "James S.A. Corey",
-      "cover": "covers/5950343577.jpg",
-      "pages": 539,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950343577?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "This Is Your Brain on Parasites: How Tiny Creatures Manipulate Our Behavior and Shape Society",
-      "author": "Kathleen McAuliffe",
-      "cover": "covers/4975375463.jpg",
-      "pages": 268,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/4975375463?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer",
-      "author": "Kai Bird",
-      "cover": "covers/5950340209.jpg",
-      "pages": 721,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950340209?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Noise: A Flaw in Human Judgment",
-      "author": "Daniel Kahneman",
-      "cover": "covers/5950339528.jpg",
-      "pages": 454,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/5950339528?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Ascension",
-      "author": "Nicholas Binge",
-      "cover": "covers/5950338768.jpg",
-      "pages": 344,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/5950338768?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Jill: A Biography of the First Lady",
-      "author": "Julie Pace",
-      "cover": "covers/5950338157.jpg",
-      "pages": 320,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/5950338157?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Water Tossing Boulders: How a Family of Chinese Immigrants Led the First Fight to Desegregate Schools in the Jim Crow South",
-      "author": "Adrienne Berard",
-      "cover": "covers/5950335747.jpg",
-      "pages": 208,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950335747?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Think Like a Freak",
-      "author": "Steven D. Levitt",
-      "cover": "covers/5950335227.jpg",
-      "pages": 293,
-      "rating": 4,
-      "link": "https://www.goodreads.com/review/show/5950335227?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "A Desolation Called Peace (Teixcalaan, #2)",
-      "author": "Arkady Martine",
-      "cover": "covers/5950334849.jpg",
-      "pages": 496,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950334849?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "A Memory Called Empire (Teixcalaan, #1)",
-      "author": "Arkady Martine",
-      "cover": "covers/5950334299.jpg",
-      "pages": 448,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950334299?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "An Immense World: How Animal Senses Reveal the Hidden Realms Around Us",
-      "author": "Ed Yong",
-      "cover": "covers/5950333691.jpg",
-      "pages": 464,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950333691?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "I Contain Multitudes: The Microbes Within Us and a Grander View of Life",
-      "author": "Ed Yong",
-      "cover": "covers/5950333377.jpg",
-      "pages": 368,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950333377?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "The Death and Life of the Great Lakes",
-      "author": "Dan Egan",
-      "cover": "covers/5950329725.jpg",
-      "pages": 364,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950329725?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "The Devil's Element: Phosphorus and a World Out of Balance",
-      "author": "Dan Egan",
-      "cover": "covers/5950329135.jpg",
-      "pages": 228,
-      "rating": 5,
-      "link": "https://www.goodreads.com/review/show/5950329135?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Supertall: How the World's Tallest Buildings Are Reshaping Our Cities and Our Lives",
-      "author": "Stefan Al",
-      "cover": "covers/5950328549.jpg",
-      "pages": 320,
-      "rating": 0,
-      "link": "https://www.goodreads.com/review/show/5950328549?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Thinking In Systems: A Primer",
-      "author": "Donella H. Meadows",
-      "cover": "covers/5950327870.jpg",
-      "pages": 218,
-      "rating": 0,
-      "link": "https://www.goodreads.com/review/show/5950327870?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "The Rational Optimist: How Prosperity Evolves",
-      "author": "Matt Ridley",
-      "cover": "covers/5950326638.jpg",
-      "pages": 448,
-      "rating": 0,
-      "link": "https://www.goodreads.com/review/show/5950326638?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Dune Messiah (Dune, #2)",
-      "author": "Frank Herbert",
-      "cover": "covers/5950325540.jpg",
-      "pages": 336,
-      "rating": 0,
-      "link": "https://www.goodreads.com/review/show/5950325540?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Dune (Dune, #1)",
-      "author": "Frank Herbert",
-      "cover": "covers/5950324948.jpg",
-      "pages": 658,
-      "rating": 0,
-      "link": "https://www.goodreads.com/review/show/5950324948?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Thrawn: Treason (Star Wars: Thrawn, #3)",
-      "author": "Timothy Zahn",
-      "cover": "covers/5950324025.jpg",
-      "pages": 333,
-      "rating": 0,
-      "link": "https://www.goodreads.com/review/show/5950324025?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Thrawn: Alliances (Star Wars: Thrawn, #2)",
-      "author": "Timothy Zahn",
-      "cover": "covers/5950323785.jpg",
-      "pages": 342,
-      "rating": 0,
-      "link": "https://www.goodreads.com/review/show/5950323785?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Lesser Evil (Star Wars: Thrawn Ascendancy, #3)",
-      "author": "Timothy Zahn",
-      "cover": "covers/5950323215.jpg",
-      "pages": 416,
-      "rating": 0,
-      "link": "https://www.goodreads.com/review/show/5950323215?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Greater Good (Star Wars: Thrawn Ascendancy, #2)",
-      "author": "Timothy Zahn",
-      "cover": "covers/5950322916.jpg",
-      "pages": 432,
-      "rating": 0,
-      "link": "https://www.goodreads.com/review/show/5950322916?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Chaos Rising (Star Wars: Thrawn Ascendancy, #1)",
-      "author": "Timothy Zahn",
-      "cover": "covers/5950322619.jpg",
-      "pages": 400,
-      "rating": 0,
-      "link": "https://www.goodreads.com/review/show/5950322619?utm_medium=api&utm_source=rss",
-      "readAt": null
-    },
-    {
-      "title": "Thrawn (Star Wars: Thrawn, #1)",
-      "author": "Timothy Zahn",
-      "cover": "covers/5950321502.jpg",
-      "pages": 427,
-      "rating": 0,
-      "link": "https://www.goodreads.com/review/show/5950321502?utm_medium=api&utm_source=rss",
-      "readAt": null
+      "link": "https://www.goodreads.com/book/show/59231624",
+      "readAt": "Tue, 14 Nov 2023 00:00:00 +0000",
+      "id": "5977788837"
     },
     {
       "title": "1000 Years of Joys and Sorrows: A Memoir",
@@ -1727,17 +1637,59 @@
       "cover": "covers/4925414552.jpg",
       "pages": 400,
       "rating": 0,
-      "link": "https://www.goodreads.com/review/show/4925414552?utm_medium=api&utm_source=rss",
-      "readAt": "Thu, 8 Sep 2022 00:00:00 +0000"
+      "link": "https://www.goodreads.com/book/show/57423429",
+      "readAt": "Thu, 8 Sep 2022 00:00:00 +0000",
+      "id": "4925414552"
     },
     {
-      "title": "Caliban’s War",
-      "author": "James S.A. Corey",
-      "cover": "covers/4925396076.jpg",
-      "pages": 624,
+      "title": "American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer",
+      "author": "Kai Bird",
+      "cover": "covers/5950340209.jpg",
+      "pages": 721,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/80571",
+      "readAt": null,
+      "id": "5950340209"
+    },
+    {
+      "title": "Dune Messiah (Dune, #2)",
+      "author": "Frank Herbert",
+      "cover": "covers/5950325540.jpg",
+      "pages": 336,
       "rating": 0,
-      "link": "https://www.goodreads.com/review/show/4925396076?utm_medium=api&utm_source=rss",
-      "readAt": null
+      "link": "https://www.goodreads.com/book/show/44492285",
+      "readAt": null,
+      "id": "5950325540"
+    },
+    {
+      "title": "Dune (Dune, #1)",
+      "author": "Frank Herbert",
+      "cover": "covers/5950324948.jpg",
+      "pages": 658,
+      "rating": 0,
+      "link": "https://www.goodreads.com/book/show/44767458",
+      "readAt": null,
+      "id": "5950324948"
+    },
+    {
+      "title": "Thinking In Systems: A Primer",
+      "author": "Donella H. Meadows",
+      "cover": "covers/5950327870.jpg",
+      "pages": 218,
+      "rating": 0,
+      "link": "https://www.goodreads.com/book/show/3828902",
+      "readAt": null,
+      "id": "5950327870"
+    },
+    {
+      "title": "The Rational Optimist: How Prosperity Evolves",
+      "author": "Matt Ridley",
+      "cover": "covers/5950326638.jpg",
+      "pages": 448,
+      "rating": 0,
+      "link": "https://www.goodreads.com/book/show/7776209",
+      "readAt": null,
+      "id": "5950326638"
     },
     {
       "title": "Leviathan Wakes",
@@ -1745,8 +1697,349 @@
       "cover": "covers/4925395603.jpg",
       "pages": 561,
       "rating": 0,
-      "link": "https://www.goodreads.com/review/show/4925395603?utm_medium=api&utm_source=rss",
-      "readAt": null
+      "link": "https://www.goodreads.com/book/show/8855321",
+      "readAt": null,
+      "id": "4925395603"
+    },
+    {
+      "title": "Caliban’s War",
+      "author": "James S.A. Corey",
+      "cover": "covers/4925396076.jpg",
+      "pages": 624,
+      "rating": 0,
+      "link": "https://www.goodreads.com/book/show/12591698",
+      "readAt": null,
+      "id": "4925396076"
+    },
+    {
+      "title": "Abaddon’s Gate (The Expanse, #3)",
+      "author": "James S.A. Corey",
+      "cover": "covers/5950343577.jpg",
+      "pages": 539,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/16131032",
+      "readAt": null,
+      "id": "5950343577"
+    },
+    {
+      "title": "Think Like a Freak",
+      "author": "Steven D. Levitt",
+      "cover": "covers/5950335227.jpg",
+      "pages": 293,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/17331349",
+      "readAt": null,
+      "id": "5950335227"
+    },
+    {
+      "title": "Cibola Burn (The Expanse, #4)",
+      "author": "James S.A. Corey",
+      "cover": "covers/5950343895.jpg",
+      "pages": 581,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/18656030",
+      "readAt": null,
+      "id": "5950343895"
+    },
+    {
+      "title": "Nemesis Games (The Expanse, #5)",
+      "author": "James S.A. Corey",
+      "cover": "covers/5950344080.jpg",
+      "pages": 536,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/22886612",
+      "readAt": null,
+      "id": "5950344080"
+    },
+    {
+      "title": "The End of All Things (Old Man's War, #6)",
+      "author": "John Scalzi",
+      "cover": "covers/6933925709.jpg",
+      "pages": 380,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/23168809",
+      "readAt": null,
+      "id": "6933925709"
+    },
+    {
+      "title": "Children of Time (Children of Time, #1)",
+      "author": "Adrian Tchaikovsky",
+      "cover": "covers/7350760712.jpg",
+      "pages": 600,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/25499718",
+      "readAt": null,
+      "id": "7350760712"
+    },
+    {
+      "title": "Babylon’s Ashes (The Expanse, #6)",
+      "author": "James S.A. Corey",
+      "cover": "covers/5950344233.jpg",
+      "pages": 532,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/25877663",
+      "readAt": null,
+      "id": "5950344233"
+    },
+    {
+      "title": "This Is Your Brain on Parasites: How Tiny Creatures Manipulate Our Behavior and Shape Society",
+      "author": "Kathleen McAuliffe",
+      "cover": "covers/4975375463.jpg",
+      "pages": 268,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/25897836",
+      "readAt": null,
+      "id": "4975375463"
+    },
+    {
+      "title": "I Contain Multitudes: The Microbes Within Us and a Grander View of Life",
+      "author": "Ed Yong",
+      "cover": "covers/5950333377.jpg",
+      "pages": 368,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/27213168",
+      "readAt": null,
+      "id": "5950333377"
+    },
+    {
+      "title": "Persepolis Rising (The Expanse, #7)",
+      "author": "James S.A. Corey",
+      "cover": "covers/5950344339.jpg",
+      "pages": 608,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/28335696",
+      "readAt": null,
+      "id": "5950344339"
+    },
+    {
+      "title": "Tiamat's Wrath (The Expanse, #8)",
+      "author": "James S.A. Corey",
+      "cover": "covers/5950344426.jpg",
+      "pages": 534,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/28335698",
+      "readAt": null,
+      "id": "5950344426"
+    },
+    {
+      "title": "Leviathan Falls (The Expanse, #9)",
+      "author": "James S.A. Corey",
+      "cover": "covers/5950344539.jpg",
+      "pages": 528,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/28335699",
+      "readAt": null,
+      "id": "5950344539"
+    },
+    {
+      "title": "Water Tossing Boulders: How a Family of Chinese Immigrants Led the First Fight to Desegregate Schools in the Jim Crow South",
+      "author": "Adrienne Berard",
+      "cover": "covers/5950335747.jpg",
+      "pages": 208,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/29092981",
+      "readAt": null,
+      "id": "5950335747"
+    },
+    {
+      "title": "The Death and Life of the Great Lakes",
+      "author": "Dan Egan",
+      "cover": "covers/5950329725.jpg",
+      "pages": 364,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/35187180",
+      "readAt": null,
+      "id": "5950329725"
+    },
+    {
+      "title": "Thrawn (Star Wars: Thrawn, #1)",
+      "author": "Timothy Zahn",
+      "cover": "covers/5950321502.jpg",
+      "pages": 427,
+      "rating": 0,
+      "link": "https://www.goodreads.com/book/show/31140332",
+      "readAt": null,
+      "id": "5950321502"
+    },
+    {
+      "title": "Memory's Legion",
+      "author": "James S.A. Corey",
+      "cover": "covers/5950345279.jpg",
+      "pages": 423,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/36130437",
+      "readAt": null,
+      "id": "5950345279"
+    },
+    {
+      "title": "Thrawn: Alliances (Star Wars: Thrawn, #2)",
+      "author": "Timothy Zahn",
+      "cover": "covers/5950323785.jpg",
+      "pages": 342,
+      "rating": 0,
+      "link": "https://www.goodreads.com/book/show/36385830",
+      "readAt": null,
+      "id": "5950323785"
+    },
+    {
+      "title": "A Memory Called Empire (Teixcalaan, #1)",
+      "author": "Arkady Martine",
+      "cover": "covers/5950334299.jpg",
+      "pages": 448,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/37794149",
+      "readAt": null,
+      "id": "5950334299"
+    },
+    {
+      "title": "A Desolation Called Peace (Teixcalaan, #2)",
+      "author": "Arkady Martine",
+      "cover": "covers/5950334849.jpg",
+      "pages": 496,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/45154547",
+      "readAt": null,
+      "id": "5950334849"
+    },
+    {
+      "title": "Thrawn: Treason (Star Wars: Thrawn, #3)",
+      "author": "Timothy Zahn",
+      "cover": "covers/5950324025.jpg",
+      "pages": 333,
+      "rating": 0,
+      "link": "https://www.goodreads.com/book/show/43160651",
+      "readAt": null,
+      "id": "5950324025"
+    },
+    {
+      "title": "Chaos Rising (Star Wars: Thrawn Ascendancy, #1)",
+      "author": "Timothy Zahn",
+      "cover": "covers/5950322619.jpg",
+      "pages": 400,
+      "rating": 0,
+      "link": "https://www.goodreads.com/book/show/53112442",
+      "readAt": null,
+      "id": "5950322619"
+    },
+    {
+      "title": "Noise: A Flaw in Human Judgment",
+      "author": "Daniel Kahneman",
+      "cover": "covers/5950339528.jpg",
+      "pages": 454,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/55339408",
+      "readAt": null,
+      "id": "5950339528"
+    },
+    {
+      "title": "Greater Good (Star Wars: Thrawn Ascendancy, #2)",
+      "author": "Timothy Zahn",
+      "cover": "covers/5950322916.jpg",
+      "pages": 432,
+      "rating": 0,
+      "link": "https://www.goodreads.com/book/show/55213748",
+      "readAt": null,
+      "id": "5950322916"
+    },
+    {
+      "title": "Lesser Evil (Star Wars: Thrawn Ascendancy, #3)",
+      "author": "Timothy Zahn",
+      "cover": "covers/5950323215.jpg",
+      "pages": 416,
+      "rating": 0,
+      "link": "https://www.goodreads.com/book/show/55213763",
+      "readAt": null,
+      "id": "5950323215"
+    },
+    {
+      "title": "Making Numbers Count: The Art and Science of Communicating Numbers",
+      "author": "Chip Heath",
+      "cover": "covers/5971795451.jpg",
+      "pages": 224,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/58605460",
+      "readAt": null,
+      "id": "5971795451"
+    },
+    {
+      "title": "Supertall: How the World's Tallest Buildings Are Reshaping Our Cities and Our Lives",
+      "author": "Stefan Al",
+      "cover": "covers/5950328549.jpg",
+      "pages": 320,
+      "rating": 0,
+      "link": "https://www.goodreads.com/book/show/58100654",
+      "readAt": null,
+      "id": "5950328549"
+    },
+    {
+      "title": "Jill: A Biography of the First Lady",
+      "author": "Julie Pace",
+      "cover": "covers/5950338157.jpg",
+      "pages": 320,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/58684305",
+      "readAt": null,
+      "id": "5950338157"
+    },
+    {
+      "title": "An Immense World: How Animal Senses Reveal the Hidden Realms Around Us",
+      "author": "Ed Yong",
+      "cover": "covers/5950333691.jpg",
+      "pages": 464,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/59575939",
+      "readAt": null,
+      "id": "5950333691"
+    },
+    {
+      "title": "Ascension",
+      "author": "Nicholas Binge",
+      "cover": "covers/5950338768.jpg",
+      "pages": 344,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/61813107",
+      "readAt": null,
+      "id": "5950338768"
+    },
+    {
+      "title": "City of Last Chances (The Tyrant Philosophers, #1)",
+      "author": "Adrian Tchaikovsky",
+      "cover": "covers/8551919490.jpg",
+      "pages": 500,
+      "rating": 3,
+      "link": "https://www.goodreads.com/book/show/60147395",
+      "readAt": null,
+      "id": "8551919490"
+    },
+    {
+      "title": "Children of Memory (Children of Time, #3)",
+      "author": "Adrian Tchaikovsky",
+      "cover": "covers/7452335222.jpg",
+      "pages": 486,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/60850767",
+      "readAt": null,
+      "id": "7452335222"
+    },
+    {
+      "title": "The Devil's Element: Phosphorus and a World Out of Balance",
+      "author": "Dan Egan",
+      "cover": "covers/5950329135.jpg",
+      "pages": 228,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/61089465",
+      "readAt": null,
+      "id": "5950329135"
+    },
+    {
+      "title": "Shroud",
+      "author": "Adrian Tchaikovsky",
+      "cover": "covers/8051317555.jpg",
+      "pages": 436,
+      "rating": 4,
+      "link": "https://www.goodreads.com/book/show/210384823",
+      "readAt": null,
+      "id": "8051317555"
     }
   ]
 }

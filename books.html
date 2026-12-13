@@ -67,7 +67,7 @@
         const noDate = [];
         books.forEach((book) => {
           if (book.readAt) {
-            const year = new Date(book.readAt).getFullYear();
+            const year = new Date(book.readAt).getUTCFullYear();
             if (!byYear[year]) byYear[year] = [];
             byYear[year].push(book);
           } else {
