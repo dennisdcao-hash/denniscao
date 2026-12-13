@@ -2,7 +2,9 @@ name: Update books from Goodreads
 
 on:
   schedule:
-    - cron: "0 8 * * 1" # Every Monday at 8am UTC
+    # Daily at 8am UTC. Goodreads no longer publishes read dates, so a book's
+    # date is the day this job first sees it on the read shelf.
+    - cron: "0 8 * * *"
   workflow_dispatch: # Allow manual trigger
 
 jobs:
@@ -10,6 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: write
     steps:
       - uses: actions/checkout@v4
 
@@ -21,5 +24,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add books.json covers/
-          git diff --cached --quiet || git commit -m "Update books from Goodreads"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update books from Goodreads"
           git push
+          # A push made with the workflow token does not start other
+          # workflows, so ask for the Pages deploy directly.
+          gh workflow run deploy.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -3,6 +3,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  workflow_dispatch: # The books workflow starts this: its own push cannot.
 
 permissions:
   pages: write
