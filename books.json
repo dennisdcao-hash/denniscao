@@ -23,6 +23,16 @@
   ],
   "read": [
     {
+      "title": "Ogres",
+      "author": "Adrian Tchaikovsky",
+      "cover": "covers/9184844999.jpg",
+      "pages": 159,
+      "rating": 3,
+      "link": "https://www.goodreads.com/book/show/58438207",
+      "readAt": "Tue, 15 Dec 2026 00:00:00 +0000",
+      "id": "9184844999"
+    },
+    {
       "title": "Saturation Point (Terrible Worlds: Transformations)",
       "author": "Adrian Tchaikovsky",
       "cover": "covers/9176496792.jpg",
@@ -2013,16 +2023,6 @@
       "id": "7452335222"
     },
     {
-      "title": "The Devil's Element: Phosphorus and a World Out of Balance",
-      "author": "Dan Egan",
-      "cover": "covers/5950329135.jpg",
-      "pages": 228,
-      "rating": 5,
-      "link": "https://www.goodreads.com/book/show/61089465",
-      "readAt": null,
-      "id": "5950329135"
-    },
-    {
       "title": "Shroud",
       "author": "Adrian Tchaikovsky",
       "cover": "covers/8051317555.jpg",
@@ -2031,6 +2031,16 @@
       "link": "https://www.goodreads.com/book/show/210384823",
       "readAt": null,
       "id": "8051317555"
+    },
+    {
+      "title": "The Devil's Element: Phosphorus and a World Out of Balance",
+      "author": "Dan Egan",
+      "cover": "covers/5950329135.jpg",
+      "pages": 228,
+      "rating": 5,
+      "link": "https://www.goodreads.com/book/show/61089465",
+      "readAt": null,
+      "id": "5950329135"
     }
   ]
 }
